@@ -18,4 +18,8 @@ mkdir -p ~/.claude/skills
 cp -r skills/* ~/.claude/skills/
 ```
 
-Each skill's `description` tells the agent when to use it.
+Each skill's `description` tells the agent when to use it. [CLAUDE.md](CLAUDE.md) holds my general working rules and says which skill fits which task. Claude Code reads it when you work in this repo. To use it in every project, add it to your own:
+
+```bash
+cat CLAUDE.md >> ~/.claude/CLAUDE.md
+```
