@@ -15,10 +15,10 @@ An experiment exists to settle a decision. Keep it small, use real data, and acc
 - **The budget** in money and time, and what stops the run early.
 
 ## Data
-- Use real production inputs, chosen to include hard cases: every language we serve, long names, missing photos, very large files.
+- Use real production inputs, chosen to include hard cases: every language you support, very long text, missing fields, very large files.
 - Get a trusted answer key: human marks, the known bug, or today's production output.
 - 30 to 50 cases to choose a direction, 100 to 200 to confirm. Say so when the sample is too small to separate close results.
-- Keep customer audio, photos, transcripts and phone numbers out of repos, fixtures and shared pages. Share totals only.
+- Keep customer data out of repos, fixtures and shared pages. Share totals only.
 
 ## Running
 - Start with the cheapest version that could kill the idea. Before testing a model, check how much of the job is plain measurement that code can do exactly.
