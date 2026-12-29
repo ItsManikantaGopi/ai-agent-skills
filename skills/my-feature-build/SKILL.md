@@ -12,7 +12,7 @@ If the repo has its own rules (`CLAUDE.md`, `.claude/rules/`, `docs/`), they win
 ## 1. Understand before designing
 - Find the existing flow that is closest to the ask and read it. Reuse beats new: an existing model, queue, endpoint or client path that already does 80% is the default.
 - Trace who else uses the code you will touch: callbacks, indexes, crons, admin pages, other repos.
-- Find the real numbers: rows, requests per minute, peak event-day load, cost per unit. Ask me only for what the code, dashboards and data can't tell you.
+- Find the real numbers: rows, requests per minute, peak load, cost per unit. Ask me only for what the code, dashboards and data can't tell you.
 
 ## 2. Settle the shape, then ask one question
 Write a short design: the flow in numbered steps, tables or contract, what is reused, what changes in shared code, PR order. Then send the decision owner:
