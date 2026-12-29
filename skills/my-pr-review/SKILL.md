@@ -30,7 +30,7 @@ One or two short lines on the exact line. Say what to change, and the reason whe
 - "Not nullable."
 - "Why skip the test env?"
 - "Verify this with metrics once, it looks like a spammy alert."
-- "We already have this enum in the image service, use that."
+- "We already have this enum in the shared library, use that."
 
 Ask when you aren't sure: "What if content-type is undefined?" Use a suggestion block for a small exact fix. Make the point once and mention the other places. Skip praise padding and anything a linter catches.
 
